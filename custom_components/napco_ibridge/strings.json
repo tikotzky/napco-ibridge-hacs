@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Napco iBridge Setup",
+        "description": "Configure your Napco iBridge panel connection",
+        "data": {
+          "host": "Panel IP Address",
+          "status_interval": "Status Update Interval (seconds)"
+        }
+      },
+      "advanced": {
+        "title": "Advanced Connection Settings",
+        "description": "Configure connection reliability settings for panel at {host}",
+        "data": {
+          "auto_reconnect": "Enable automatic reconnection",
+          "max_reconnect_attempts": "Maximum reconnection attempts (0 = unlimited)",
+          "reconnect_interval": "Initial reconnection interval (seconds)",
+          "max_reconnect_interval": "Maximum reconnection interval (seconds)",
+          "connection_timeout": "Connection timeout (seconds)"
+        }
+      },
+      "confirm": {
+        "title": "Confirm Panel Discovery",
+        "description": "A Napco panel was discovered at {host}. Do you want to add it?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the panel",
+      "unknown": "Unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "Device is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Napco iBridge Options",
+        "description": "Configure connection and polling settings",
+        "data": {
+          "status_interval": "Status Update Interval (seconds)",
+          "auto_reconnect": "Enable automatic reconnection",
+          "max_reconnect_attempts": "Maximum reconnection attempts (0 = unlimited)",
+          "reconnect_interval": "Initial reconnection interval (seconds)",
+          "max_reconnect_interval": "Maximum reconnection interval (seconds)",
+          "connection_timeout": "Connection timeout (seconds)"
+        }
+      }
+    }
+  }
+}
